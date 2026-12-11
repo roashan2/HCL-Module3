@@ -1,0 +1,6 @@
+@HCL_Module6_Rest_API_Development_HostAddress = http://localhost:5220
+
+GET {{HCL_Module6_Rest_API_Development_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
